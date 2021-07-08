@@ -1,0 +1,1 @@
+The main Kontrolo GUI is enabled from first start. There are 4 more GUIs that can be shown. These can be enabled through the Minecraft Controls menu. 
